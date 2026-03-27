@@ -46,3 +46,16 @@ li {
 section:last-child {
   margin-bottom: 0;
 }
+
+/* Add custom CSS for responsiveness */
+@media screen and (max-width: 768px) {
+  header {
+    padding: 10px 0;
+  }
+  main {
+    padding: 10px;
+  }
+  section {
+    padding: 15px;
+  }
+}

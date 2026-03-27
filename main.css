@@ -8,7 +8,7 @@ body {
 header {
   background-image: url("images/background.jpg");
   background-size: cover;
-  padding: 50px;
+  padding: 5vw; /* Adjust padding using viewport units */
   color: white;
   text-align: center;
 }
@@ -16,8 +16,20 @@ header {
 .cta-buttons {
   display: flex;
   justify-content: center;
-  margin-top: 20px;
+  margin-top: 2vw; /* Adjust margin using viewport units */
 }
+
+/* Add media queries for responsiveness */
+@media screen and (min-width: 768px) {
+  header {
+    padding: 50px; /* Reset padding for larger screens */
+  }
+  .cta-buttons {
+    margin-top: 20px; /* Reset margin for larger screens */
+  }
+}
+
+/* Other CSS styles remain the same */
 
 .cta-buttons a {
   padding: 10px 20px;
